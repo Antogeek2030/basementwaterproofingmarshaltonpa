@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'About Us | Basement Waterproofing Marshallton PA';
+const description = 'Learn about our local Marshallton waterproofing team. We focus on thorough inspection, durable systems, and clear communication.';
+const phone = '(610) 555-0162';
+const phoneLink = 'tel:+16105550162';
+---
+<BaseLayout title={title} description={description}>
+  <section class="page-hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
+    <h1>About Basement Waterproofing Marshallton PA</h1>
+    <p>Local waterproofing built on careful inspection and practical systems.</p>
+  </div></section>
+  <section class="section"><div class="container" style="max-width:800px;">
+    <p>Basement Waterproofing Marshallton PA helps homeowners keep basements and crawl spaces dry with interior drains, sump systems, crack repair, and moisture control. We serve Marshallton, West Chester, Downingtown, and surrounding Pennsylvania communities.</p>
+    <p>Our approach is straightforward: inspect carefully, explain how water is entering, recommend systems matched to the property, and install with attention to long-term performance. Whether you need a single crack sealed or a full perimeter system, we aim to make the process clear and respectful of your home.</p>
+    <h2>What Guides Our Work</h2>
+    <ul>
+      <li><strong>Inspection first</strong> — Understand the water path before recommending a solution.</li>
+      <li><strong>Right-sized systems</strong> — Match the approach to the problem and the structure.</li>
+      <li><strong>Clear communication</strong> — You understand the findings, options, and cost.</li>
+      <li><strong>Local focus</strong> — We serve Marshallton and nearby Pennsylvania communities.</li>
+    </ul>
+    <h2>Service Area</h2>
+    <p>We serve Marshallton, West Chester, Downingtown, Exton, Westtown, East Bradford, Chadds Ford, Kennett Square, and nearby communities. If you are unsure whether we cover your address, <a href="/contact/">contact us</a>.</p>
+    <p><a href={phoneLink} class="btn btn-primary">Call {phone}</a> <a href="/contact/" class="btn btn-outline" style="margin-left:0.75rem;">Send a Message</a></p>
+  </div></section>
+</BaseLayout>

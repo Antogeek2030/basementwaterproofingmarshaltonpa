@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data/services';
+const title = 'Basement Waterproofing Marshallton PA | Sump Pumps & Drainage';
+const description = 'Professional basement waterproofing in Marshallton, PA. Interior drains, sump pumps, crawl space moisture control, and more. Call for an inspection.';
+const featured = services.slice(0, 6);
+const phone = '(610) 555-0162';
+const phoneLink = 'tel:+16105550162';
+---
+<BaseLayout title={title} description={description}>
+  <section class="hero">
+    <div class="container">
+      <h1>Basement Waterproofing in Marshallton, PA</h1>
+      <p>Keep your basement dry with interior drains, sump systems, crack repair, and crawl space moisture control. Serving Marshallton, West Chester, Downingtown, and nearby communities.</p>
+      <div class="hero-actions">
+        <a href={phoneLink} class="btn btn-primary">Call {phone}</a>
+        <a href="/contact/" class="btn btn-outline">Request Inspection</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Waterproofing Services</h2>
+      <p class="section-subtitle">Solutions for wet basements, foundation seepage, and crawl space moisture.</p>
+      <div class="card-grid">
+        {featured.map((s) => (
+          <article class="card">
+            <h3><a href={`/services/${s.slug}/`}>{s.title}</a></h3>
+            <p>{s.shortDesc}</p>
+            <a href={`/services/${s.slug}/`} class="btn btn-outline" style="padding:0.5rem 1rem;font-size:0.9rem;">Learn more</a>
+          </article>
+        ))}
+      </div>
+      <p class="text-center" style="margin-top:2rem;"><a href="/services/" class="btn btn-primary">View All Services</a></p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Homeowners Call Us</h2>
+      <p class="section-subtitle">Straightforward waterproofing focused on lasting dryness and clear communication.</p>
+      <div class="trust-grid">
+        <div class="trust-item"><div class="icon" aria-hidden="true">🔍</div><h3>Thorough Inspection</h3><p>We identify how water enters before recommending a system.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🏠</div><h3>Local Service</h3><p>Serving Marshallton, West Chester, and nearby Pennsylvania communities.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">💧</div><h3>Proven Systems</h3><p>Interior drains, sump pumps, and moisture control matched to your home.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">📋</div><h3>Clear Estimates</h3><p>Written pricing explained upfront so you know what to expect.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">What Customers Say</h2>
+      <p class="section-subtitle">Feedback from homeowners we have helped with wet basements.</p>
+      <div class="review-grid">
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“After years of seepage along one wall, the interior drain and sump system finally kept the basement dry through heavy rains.”</blockquote><cite>— Homeowner in Marshallton</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Clear explanation of options and a fair price. Installation was clean and the crew respected our finished space.”</blockquote><cite>— Resident in West Chester</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Battery backup sump gave us peace of mind after a storm outage. Professional from start to finish.”</blockquote><cite>— Customer in Downingtown</cite></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Wet Basement?</h2>
+        <p>Call for an inspection or send a message describing the water issue. We will help you take the next step.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+          <a href={phoneLink} class="btn btn-primary" style="background:white;color:var(--color-secondary);">Call {phone}</a>
+          <a href="/contact/" class="btn btn-outline" style="border-color:white;color:white;">Contact Form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
